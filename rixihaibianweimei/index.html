@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日系海边唯美人像摄影_海边逆光人像拍摄技巧_胶片感动漫感摄影</title>
+<meta name="description" content="日系海边唯美人像摄影工作室，专注海边逆光、淡蓝胶片感与自然抓拍，提供拍摄引导、服装搭配与后期调色服务，记录属于你的海风记忆。">
+<meta name="keywords" content="日系海边唯美人像摄影,海边逆光人像拍摄技巧,胶片感动漫感摄影">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --sea:#1f6f8b;
+  --sea-deep:#12475c;
+  --sky:#a9d6e5;
+  --sand:#f2e8dc;
+  --ink:#1b2a33;
+  --muted:#5d7481;
+  --card:#ffffff;
+  --accent:#e6a15c;
+  --line:rgba(27,42,51,.12);
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,71,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#f6fbfd 0%,#eef6f9 40%,#f8f4ef 100%);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--sea-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+section{padding:clamp(2.5rem,6vw,5rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--sea);text-transform:uppercase;font-weight:700;margin-bottom:.6rem
+}
+h2{font-size:clamp(1.45rem,3.2vw,2.1rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:#2f4450}
+.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--muted)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--sea-deep)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--sea-deep);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;font-weight:600
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px
+}
+.nav ul{list-style:none;display:flex;gap:clamp(.6rem,2vw,1.6rem);margin:0;padding:0}
+.nav a{font-size:.95rem;font-weight:600;color:var(--ink);padding:.35rem 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--sea);border-bottom-color:var(--sea);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+  background:
+    radial-gradient(60% 80% at 80% 10%,rgba(169,214,229,.75),transparent 60%),
+    radial-gradient(50% 70% at 10% 90%,rgba(230,161,92,.35),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.6vw,3rem);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--sea);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--sea);color:#fff;box-shadow:0 8px 20px rgba(31,111,139,.28)}
+.btn-primary:hover{background:var(--sea-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--sea-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--sea);transform:translateY(-2px);text-decoration:none}
+.hero-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5}
+.hero-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.hero-photo:hover img{transform:scale(1.05)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--sea-deep)}
+
+/* section heads */
+.sec-head{max-width:52rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+/* cards */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(18,71,92,.06);transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;cursor:pointer
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,71,92,.16)}
+.card img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .6s ease}
+.card:hover img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;
+  color:var(--sea-deep);background:rgba(169,214,229,.38);padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem
+}
+.card-body p{font-size:.93rem;color:var(--muted);margin-bottom:1rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.85rem}
+.like-btn,.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;font-size:.85rem;color:var(--ink);
+  transition:background .18s ease,border-color .18s ease,color .18s ease
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--sea);color:var(--sea-deep)}
+.like-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn.active{background:var(--sea);border-color:var(--sea);color:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  cursor:pointer;color:var(--ink);font-weight:600;transition:all .18s ease
+}
+.chip:hover{border-color:var(--sea);color:var(--sea-deep)}
+.chip.active{background:var(--sea-deep);border-color:var(--sea-deep);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem
+}
+.search-box input{border:0;outline:none;font-size:.9rem;background:transparent;width:min(190px,45vw);color:var(--ink)}
+.search-box button{
+  border:0;background:var(--sea);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer;font-weight:700
+}
+.filter-hint{font-size:.82rem;color:var(--muted);margin-bottom:1rem;min-height:1.2em}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;box-shadow:0 4px 14px rgba(18,71,92,.05)
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:rgba(31,111,139,.25);display:block;margin-bottom:.4rem
+}
+.step h3{margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.75rem;color:#2f4450;font-size:.95rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.1rem;width:1.25rem;height:1.25rem;border-radius:50%;
+  background:rgba(31,111,139,.12);color:var(--sea-deep);font-size:.78rem;display:grid;place-items:center;font-weight:800
+}
+
+/* faq */
+.faq{max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink)
+}
+.faq-q .mark{color:var(--sea);font-size:1.2rem;transition:transform .2s ease}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease}
+.faq-a.open{max-height:340px;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.93rem;color:var(--muted);margin:0}
+
+/* quote / CTA */
+.cta{
+  background:linear-gradient(120deg,var(--sea-deep),#1f6f8b 60%,#2d8ba8);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  box-shadow:0 18px 40px rgba(18,71,92,.28)
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86);max-width:44rem;margin-inline:auto}
+.cta .btn-primary{background:#fff;color:var(--sea-deep)}
+.cta .btn-primary:hover{background:var(--sand)}
+
+/* footer */
+.site-footer{background:#12303c;color:#c9dde5;padding:clamp(2rem,5vw,3.2rem) 0 1.4rem;margin-top:clamp(2rem,5vw,4rem)}
+.site-footer a{color:#a9d6e5}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;letter-spacing:.04em}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c2cc}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa9b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,160%);background:var(--sea-deep);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;z-index:200;
+  transition:transform .3s ease;box-shadow:0 10px 24px rgba(0,0,0,.2)
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--sea);color:#fff;border:0;cursor:pointer;font-size:1.05rem;display:none;
+  place-items:center;box-shadow:0 8px 20px rgba(31,111,139,.4);z-index:150
+}
+.to-top.show{display:grid}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(11,32,42,.55);display:none;place-items:center;z-index:180;padding:1.2rem
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.8rem;width:min(430px,100%);box-shadow:0 20px 50px rgba(0,0,0,.3);
+  animation:pop .22s ease
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{margin-top:0}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;
+  font-family:inherit;margin-bottom:.8rem;resize:vertical;color:var(--ink)
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* responsive */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.2fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease
+  }
+  .nav.open{max-height:380px}
+  .nav ul{flex-direction:column;gap:0;padding:.5rem 4vw 1rem}
+  .nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .hero-grid,.split{grid-template-columns:1fr}
+  .hero-photo{order:-1;aspect-ratio:16/11}
+  .g3,.g2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%;justify-content:space-between}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <div class="logo">日系海边<span>唯美</span>人像摄影</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#works">作品集</a></li>
+        <li><a href="#guide">拍摄流程</a></li>
+        <li><a href="#styling">海边造型</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Sea Breeze Portrait Studio</span>
+        <h1>日系海边唯美人像摄影，把一整片海风收进你的夏天</h1>
+        <p class="lead">我们专注日系海边唯美人像摄影的完整实现：从潮汐时间的挑选、逆光与散射光的运用，到淡蓝胶片感的后期调色。用一半的留白与自然抓拍，记录海边逆光人像最松弛的瞬间，让每一张胶片感动漫感摄影作品都像一段可以回看的夏天。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约拍摄档期</a>
+          <a class="btn btn-ghost" href="#works">查看海边作品集</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9 年</strong>海边拍摄经验</div>
+          <div><strong>1200+</strong>组海岸人像记录</div>
+          <div><strong>4 小时</strong>黄金时段跟拍</div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=900&q=80" alt="日系海边唯美人像摄影作品，少女在浅海逆光中回眸的淡蓝胶片感画面">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Philosophy</span>
+        <h2>什么是我们理解的日系海边唯美人像摄影</h2>
+        <p class="lead">日系海边唯美人像摄影并不等于“把画面调白”。它更接近一种光线与情绪的克制表达：低饱和的海面、略带青蓝的天空、被风吹乱的发丝，以及人物看向镜头之外的那一点点留白。</p>
+      </div>
+      <div class="grid g3">
+        <article class="step">
+          <h3>自然的姿态优先</h3>
+          <p>海边逆光人像拍摄技巧里最关键的一条，是让人物“动起来”。我们习惯用行走、踩浪、转身、挡光等连续动作代替僵硬摆拍，让海风成为共同的造型师。</p>
+        </article>
+        <article class="step">
+          <h3>淡蓝胶片的色调</h3>
+          <p>光线穿过薄云时，海面会呈现柔和的灰蓝色。我们用低对比的胶片曲线保留高光细节，让肤色偏暖、天空偏冷，形成日系海边唯美人像摄影特有的通透感。</p>
+        </article>
+        <article class="step">
+          <h3>留白与呼吸感</h3>
+          <p>画面里保留二分之一的海与天，人物不必占满构图。适度的留白让人物情绪更突出，也让胶片感动漫感摄影的叙事更接近一帧电影静帧。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2>海边作品集：按风格筛选你的心动画面</h2>
+        <p class="lead">下方为近期完成的部分创作，可按主题标签筛选，也可以直接搜索关键词。每一组作品都围绕日系海边唯美人像摄影展开，记录不同海况下的光线变化。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="backlight">逆光</button>
+        <button class="chip" data-filter="film">胶片感</button>
+        <button class="chip" data-filter="night">蓝调黄昏</button>
+        <button class="chip" data-filter="couple">双人</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索：逆光 / 胶片 / 黄昏" aria-label="搜索作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">共 6 组作品，当前显示全部。</p>
+
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-cat="backlight film" data-keywords="逆光 胶片 海边 回眸 少女">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80" alt="海边逆光人像，少女站在退潮的礁石上，夕阳在身后形成金色轮廓光">
+          <div class="card-body">
+            <span class="tag">逆光 · 胶片感</span>
+            <h3>礁石上的金色轮廓</h3>
+            <p>日落前 40 分钟的低角度阳光穿过薄云，人物侧身让发丝被勾出金边，是海边逆光人像拍摄技巧中最易出片的一种光位。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="128">♡ <span class="num">128</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="film" data-keywords="胶片 淡蓝 海面 动漫感">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="淡蓝色海面与白色浪花，胶片感动漫感摄影构图，人物背影留白构图">
+          <div class="card-body">
+            <span class="tag">胶片感 · 留白</span>
+            <h3>只有浪声的二分之一</h3>
+            <p>用大面积的浅海与天空做背景，人物只占画面左下角。淡蓝胶片感让天空与海面自然过渡，形成动漫感的清透配色。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="96">♡ <span class="num">96</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night backlight" data-keywords="黄昏 逆光 海风 长发">
+          <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=800&q=80" alt="蓝调黄昏的海边，长发少女被海风吹起头发，逆光剪影，日系唯美氛围">
+          <div class="card-body">
+            <span class="tag">蓝调黄昏</span>
+            <h3>海风把黄昏吹散了</h3>
+            <p>太阳沉入海平线后的 20 分钟，天空转为柔和的蓝紫色。此时用高感光度保留一点颗粒，反而更像胶片感动漫感摄影的深夜片段。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="154">♡ <span class="num">154</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="couple film" data-keywords="双人 情侣 海边 牵手">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80" alt="双人海边人像，情侣赤脚踩在浅浪中牵手奔跑，逆光与浪花交织">
+          <div class="card-body">
+            <span class="tag">双人 · 动态</span>
+            <h3>踩着浪花奔跑的两双脚</h3>
+            <p>双人拍摄更需要节奏感，我们会先让两人随意走动，在第三步或第五步按下快门，抓取最像“刚刚发生”的瞬间。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="87">♡ <span class="num">87</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="backlight film" data-keywords="逆光 纱 海面 柔光">
+          <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=80" alt="海边逆光人像，少女手持半透明薄纱站在浅水区，阳光透过纱形成柔光">
+          <div class="card-body">
+            <span class="tag">逆光 · 柔光</span>
+            <h3>薄纱接住的那束光</h3>
+            <p>半透明布料是海边逆光人像拍摄技巧中的天然柔光箱。把纱举到太阳侧前方，人物的面部阴影会变得更干净通透。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="113">♡ <span class="num">113</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-keywords="蓝调 夜海 闪光 动漫感">
+          <img src="https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=800&q=80" alt="蓝调时刻的海岸，人物侧脸被暖色补光点亮，背景是深蓝色海面">
+          <div class="card-body">
+            <span class="tag">蓝调 · 暖补光</span>
+            <h3>夜色里的那盏暖灯</h3>
+            <p>用低功率暖色手灯在人物侧前方补光，与冷调海面形成温度差，这是胶片感动漫感摄影中常用的冷暖对比手法。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="74">♡ <span class="num">74</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Shooting Process</span>
+        <h2>一次日系海边唯美人像摄影的完整流程</h2>
+        <p class="lead">从沟通到交付，我们把海边拍摄拆成四个可控环节，确保每一次出海都不只是“碰运气”，而是把光线、潮汐与情绪提前安排好。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>前期沟通与造型确认</h3>
+          <p>了解你偏好的色调与情绪，推荐浅色棉麻、薄纱、白衬衫等低饱和服装，并确认是否携带道具，避免在实地浪费时间。</p>
+        </div>
+        <div class="step">
+          <h3>潮汐与光线档期</h3>
+          <p>根据拍摄海域的退潮时间安排抵达时刻，优先选择日出后 1 小时与日落前 2 小时，海面反光柔和，人物轮廓更干净。</p>
+        </div>
+        <div class="step">
+          <h3>现场引导与抓拍</h3>
+          <p>拍摄现场不谈“姿势”，而是用指令带你走动、踩水、转身、闭眼听风，让海边逆光人像拍摄技巧自然融入过程。</p>
+        </div>
+        <div class="step">
+          <h3>选片与胶片调色</h3>
+          <p>初选后统一处理肤色与海面色偏，保留高光颗粒与轻微雾面感，最终呈现稳定的淡蓝胶片感与日系留白。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLING -->
+  <section id="styling">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Styling Notes</span>
+        <h2>海边造型与光线细节，决定照片的通透度</h2>
+        <p>海边环境复杂，风、盐、湿气都会影响造型呈现出片。我们在正式拍摄前通常会确认以下细节，让日系海边唯美人像摄影的画面更干净、更耐看。</p>
+        <ul class="checklist">
+          <li><strong>服装色系：</strong>白、米白、浅蓝、灰蓝、淡杏色最贴合海面背景，尽量避免高饱和荧光色出现抢焦。</li>
+          <li><strong>面料选择：</strong>棉麻、轻薄针织与半透明纱类更吃风，能在逆光下形成自然的透光层次。</li>
+          <li><strong>妆面思路：</strong>以清透底妆为主，唇色偏水润淡粉，避免厚重高光在强光下反光。</li>
+          <li><strong>光线判断：</strong>薄云天气的散射光最适合拍近景特写；晴日正午则改用侧逆光与浅景深拉开层次。</li>
+          <li><strong>镜头选择：</strong>常用 50mm 与 85mm 定焦，前者保留环境，后者压缩海面与人物距离，制造安静的氛围。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80" alt="海边拍摄造型准备，浅色棉麻衣物与草帽放在沙滩上，日系海边人像氛围">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于海边人像摄影的常见疑问</h2>
+        <p class="lead">这些问题来自真实的预约沟通，整理在一起方便你快速判断档期与准备事项。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下雨或大风天还能拍摄吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>小雨与薄云天反而容易拍出柔和的散射光，是海边逆光人像拍摄技巧中常被低估的天气。若遇到强风或雷雨，我们会提前 24 小时沟通改期，不额外收取改期费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不会摆姿势，拍摄时会尴尬吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>完全不需要提前练习。我们会用语言引导你走动、看潮水、听风，摄影师在过程中抓取自然表情。很多满意的胶片感动漫感摄影作品，恰恰出现在你笑场的那一秒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">后期会把人脸修得很假吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>我们以统一色调与清理瑕疵为主，保留皮肤质感与原有五官结构。整体风格保持淡蓝胶片感，高光处允许轻微颗粒与雾面，不追求过度磨皮。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一天适合安排多少个拍摄场景？<span class="mark">+</span></button>
+          <div class="faq-a"><p>建议单日不超过两个场景：礁石滩与浅水沙滩的光线差异明显，中间需要一次换装与补妆时间。日落前后的黄金时段应集中用于海边逆光人像拍摄，避免频繁移动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以带宠物或朋友一起入镜吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>欢迎。双人或带宠物的拍摄会适当调整节奏，建议提前告知性格特点，方便我们在现场用更少的指令完成抓拍。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把这片海，留成你的一张照片</h2>
+        <p>如果你正在寻找一组不刻意、不甜腻的日系海边唯美人像摄影，欢迎告诉我们你的城市、日期与想拍的情绪，我们会回一份包含光线时段与造型建议的拍摄方案。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" type="button" id="openSubmit">提交拍摄需求</button>
+          <button class="btn btn-primary" type="button" id="copyLink" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6);box-shadow:none">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日系海边唯美人像摄影</h3>
+        <p>专注海岸线人像创作，用逆光、淡蓝胶片感与自然抓拍，记录每一次海风拂面的瞬间。提供拍摄引导、造型建议与统一调色交付。</p>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#works">海边人像作品集</a></li>
+          <li><a href="#guide">拍摄流程说明</a></li>
+          <li><a href="#styling">海边造型搭配</a></li>
+          <li><a href="#faq">预约常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速联系</h3>
+        <ul>
+          <li>预约邮箱：studio@seabreeze-portrait.example</li>
+          <li>拍摄时段：日出后 1 小时 / 日落前 2 小时</li>
+          <li>服务城市：沿海城市及周边海岸线</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 日系海边唯美人像摄影 · 所有作品版权归创作者所有</span>
+      <span>拍摄须知 · 隐私说明 · 档期查询</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提交拍摄需求</h3>
+    <p style="font-size:.9rem;color:#5d7481;margin-top:-.4rem">留下你的拍摄想法，我们会尽快回复光线时段建议。</p>
+    <input type="text" id="mName" placeholder="称呼" aria-label="称呼">
+    <input type="text" id="mDate" placeholder="期望日期，如 2026-12-20" aria-label="期望日期">
+    <textarea id="mNote" rows="3" placeholder="想拍的风格，例如：逆光、淡蓝胶片感、双人" aria-label="拍摄想法"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeModal">取消</button>
+      <button class="btn btn-primary" type="button" id="sendModal">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"日系海边唯美人像摄影",
+  "description":"专注日系海边唯美人像摄影创作，提供海边逆光人像拍摄技巧指导、淡蓝胶片感调色与胶片感动漫感摄影风格交付。",
+  "image":"https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=900&q=80",
+  "priceRange":"$$",
+  "areaServed":"中国沿海城市",
+  "url":"https://seabreeze-portrait.example/",
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"海边逆光人像拍摄"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"日系胶片感人像后期调色"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"海边造型与拍摄方案咨询"}}
+  ]
+}
+</script>
+
+<script>
+/* 移动端导航折叠 */
+var navToggle=document.getElementById('navToggle');
+var mainNav=document.getElementById('mainNav');
+navToggle.addEventListener('click',function(){
+  var open=mainNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded',open?'true':'false');
+  navToggle.textContent=open?'收起':'菜单';
+});
+mainNav.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){
+    mainNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+    navToggle.textContent='菜单';
+  }
+});
+
+/* 标签筛选 + 搜索 */
+var chips=document.querySelectorAll('.chip');
+var cards=document.querySelectorAll('#workGrid .card');
+var hint=document.getElementById('filterHint');
+var searchInput=document.getElementById('searchInput');
+var searchBtn=document.getElementById('searchBtn');
+var activeFilter='all';
+
+function applyFilter(){
+  var kw=(searchInput.value||'').trim();
+  var shown=0;
+  cards.forEach(function(c){
+    var catOk=activeFilter==='all'||c.dataset.cat.split(' ').indexOf(activeFilter)>-1;
+    var text=(c.dataset.keywords+' '+c.textContent).toLowerCase();
+    var kwOk=!kw||text.indexOf(kw.toLowerCase())>-1;
+    var ok=catOk&&kwOk;
+    c.style.display=ok?'':'none';
+    if(ok)shown++;
+  });
+  hint.textContent= kw||activeFilter!=='all'
+    ? '筛选条件：'+(activeFilter==='all'?'全部':activeFilter)+(kw?' + 关键词「'+kw+'」':'')+'，共 '+shown+' 组作品。'
+    : '共 '+cards.length+' 组作品，当前显示全部。';
+  if(shown===0) hint.textContent='没有找到匹配的作品，试试「逆光」「胶片」或「黄昏」。';
+}
+chips.forEach(function(ch){
+  ch.addEventListener('click',function(){
+    chips.forEach(function(x){x.classList.remove('active')});
+    ch.classList.add('active');
+    activeFilter=ch.dataset.filter;
+    applyFilter();
+  });
+});
+searchBtn.addEventListener('click',applyFilter);
+searchInput.addEventListener('input',applyFilter);
+
+/* 点赞与收藏 */
+document.querySelectorAll('.like-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var num=btn.querySelector('.num');
+    var n=parseInt(btn.dataset.count,10);
+    if(btn.classList.toggle('active')){
+      n++;btn.dataset.count=n;num.textContent=n;btn.firstChild.nodeValue='♥ ';
+    }else{
+      n--;btn.dataset.count=n;num.textContent=n;btn.firstChild.nodeValue='♡ ';
+    }
+  });
+});
+document.querySelectorAll('.fav-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var on=btn.classList.toggle('active');
+    btn.textContent=on?'已收藏':'收藏';
+    showToast(on?'已加入收藏夹':'已取消收藏');
+  });
+});
+
+/* FAQ 折叠 */
+document.querySelectorAll('.faq-q').forEach(function(q){
+  q.addEventListener('click',function(){
+    var a=q.nextElementSibling;
+    var expanded=q.getAttribute('aria-expanded')==='true';
+    document.querySelectorAll('.faq-q').forEach(function(o){
+      o.setAttribute('aria-expanded','false');
+      o.nextElementSibling.classList.remove('open');
+    });
+    if(!expanded){
+      q.setAttribute('aria-expanded','true');
+      a.classList.add('open');
+    }
+  });
+});
+
+/* 弹窗：提交拍摄需求 */
+var modal=document.getElementById('submitModal');
+document.getElementById('openSubmit').addEventListener('click',function(){
+  modal.classList.add('show');
+  document.getElementById('mName').focus();
+});
+document.getElementById('closeModal').addEventListener('click',function(){modal.classList.remove('show')});
+modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show')});
+document.getElementById('sendModal').addEventListener('click',function(){
+  var name=document.getElementById('mName').value.trim();
+  var date=document.getElementById('mDate').value.trim();
+  if(!name){showToast('请先填写你的称呼');return;}
+  modal.classList.remove('show');
+  showToast('已收到 '+(date||'你的')+' 拍摄需求，我们会尽快联系');
+  document.getElementById('mName').value='';
+  document.getElementById('mDate').value='';
+  document.getElementById('mNote').value='';
+});
+
+/* 复制链接 */
+document.getElementById('copyLink').addEventListener('click',function(){
+  var url=location.href;
+  function done(){showToast('本页链接已复制，欢迎分享给同行伙伴')}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done,function(){legacy()});
+  }else{legacy()}
+  function legacy(){
+    var ta=document.createElement('textarea');
+    ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+});
+
+/* Toast */
+var toastEl=document.getElementById('toast');
+var toastTimer;
+function showToast(msg){
+  toastEl.textContent=msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2200);
+}
+
+/* 回到顶部 */
+var toTop=document.getElementById('toTop');
+window.addEventListener('scroll',function(){
+  if(window.scrollY>420){toTop.classList.add('show')}else{toTop.classList.remove('show')}
+},{passive:true});
+toTop.addEventListener('click',function(){
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+</script>
+</body>
+</html>
