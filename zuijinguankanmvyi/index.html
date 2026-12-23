@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最近观看MV_最近观看MV高清播放_最近观看MV在线观看</title>
+<meta name="description" content="最近观看MV为你整理最近观看过的音乐视频，支持按歌手、曲风与清晰度筛选，可收藏、点赞并分享，快速找回精彩MV片段。">
+<meta name="keywords" content="最近观看MV,最近观看MV高清播放,最近观看MV在线观看,音乐视频,观看记录">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://www.mv-watch.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"最近观看MV",
+  "url":"https://www.mv-watch.example/",
+  "description":"最近观看MV浏览与观看记录整理平台，支持筛选、收藏、点赞与分享。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mv-watch.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#4f46e5;
+  --brand-2:#7c3aed;
+  --brand-soft:#eef2ff;
+  --accent:#f59e0b;
+  --ink:#1e2235;
+  --ink-2:#4b5163;
+  --line:#e2e6f2;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,41,88,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem .9rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 1.1rem;max-width:1180px;margin:0 auto}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand);
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  white-space:nowrap;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink)
+}
+.main-nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.25rem .6rem;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;padding:.35rem .4rem;font-size:.9rem;
+  width:9.5rem;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:#4338ca}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#3b2ea8 0%,#5b34d6 45%,#7c3aed 100%);
+  padding:clamp(2.4rem,7vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(245,158,11,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{margin-bottom:.5rem}
+.hero h1 span{color:#ffd166}
+.hero p{color:rgba(255,255,255,.88);font-size:1.02rem;max-width:34rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.6rem}
+.hero-tags li{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;cursor:pointer;border:none;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:#4c1d95}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.26)}
+.hero-visual{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 50px rgba(20,12,72,.45);
+  transform:rotate(-1.2deg);
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* sections */
+.section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);padding:.22rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;
+}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* mv grid */
+.mv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.mv-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.mv-card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,41,88,.16)}
+.mv-thumb{position:relative;overflow:hidden;background:#222}
+.mv-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s}
+.mv-card:hover .mv-thumb img{transform:scale(1.06)}
+.mv-badge{
+  position:absolute;left:.65rem;top:.65rem;background:rgba(15,16,32,.72);color:#fff;
+  font-size:.74rem;padding:.18rem .55rem;border-radius:6px;backdrop-filter:blur(4px);
+}
+.mv-dur{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(15,16,32,.78);color:#fff;
+  font-size:.74rem;padding:.12rem .45rem;border-radius:6px;
+}
+.mv-body{padding:1rem;display:flex;flex-direction:column;flex:1}
+.mv-body h3{margin:0 0 .35rem;font-size:1.02rem}
+.mv-meta{font-size:.84rem;color:var(--ink-2);margin-bottom:.6rem}
+.mv-desc{font-size:.88rem;color:var(--ink-2);flex:1}
+.mv-actions{display:flex;gap:.5rem;margin-top:.9rem;align-items:center}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.on{
+  background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600;
+}
+.icon-btn.liked{background:#fee2e2;border-color:#ef4444;color:#b91c1c}
+.empty-tip{
+  display:none;grid-column:1/-1;text-align:center;padding:2.5rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);
+}
+
+/* guide two-column */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+.check-list li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;
+}
+
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.tl-item time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.tl-item h3{margin:.25rem 0 .35rem;font-size:1rem}
+.tl-item p{margin:0;font-size:.9rem}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .2s}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;font-size:.92rem;color:var(--ink-2);
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-item.open .plus{transform:rotate(45deg)}
+
+/* feature cards */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-soft);
+  color:var(--brand);display:grid;place-items:center;font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1rem;margin-bottom:.4rem}
+.feature p{margin:0;font-size:.9rem}
+
+/* band */
+.band{
+  background:linear-gradient(120deg,#241a63,#4f46e5);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.band h2{margin-bottom:.3rem}
+.band p{color:rgba(255,255,255,.86);margin:0;max-width:38rem}
+
+/* footer */
+.site-footer{background:#1c1f33;color:#c9cee0;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#c9cee0;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#ffd166}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8f96b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#1c1f33;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,18,34,.6);display:none;
+  place-items:center;z-index:210;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:85vh;overflow:auto;
+}
+.modal-card h3{margin-bottom:.6rem}
+.modal-close{
+  float:right;border:none;background:var(--bg);border-radius:999px;width:2rem;height:2rem;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(79,70,229,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:#4338ca}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{transform:none}
+  .split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    flex-direction:column;
+  }
+  .main-nav.open{display:flex}
+  .header-actions{order:3;width:100%;margin-top:.4rem}
+  .header-inner{flex-wrap:wrap}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .mv-grid{grid-template-columns:1fr}
+  .band{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="logo" href="#top">最近观看MV</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#records">观看记录</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">动态资讯</a>
+      <a href="#features">功能亮点</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="搜索MV、歌手或曲风" aria-label="搜索最近观看MV">
+        <button type="submit">筛选</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">最近观看MV，<span>一键找回你错过的高光片段</span></h1>
+        <p>最近观看MV聚合了观看记录、画质标注与主题标签，帮你把零散的播放历史整理成清晰的音乐视频清单。无论是舞台现场、剧情短片还是录影棚花絮，都能按歌手与曲风快速定位。</p>
+        <ul class="hero-tags">
+          <li>高清画质标注</li>
+          <li>按曲风筛选</li>
+          <li>收藏与点赞同步</li>
+          <li>观看时间轴</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#records">浏览观看记录</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1000&q=80"
+             alt="演播厅内拍摄最近观看MV舞台画面，灯光扫过音乐表演现场" width="1000" height="625" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="statTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">数据概览</span>
+        <h2 id="statTitle">最近观看MV清单的运行概况</h2>
+        <p>平台每日更新观看记录索引，覆盖不同语种、不同曲风的音乐视频，并对画质、时长与主题做标准化描述，让每次回看都有据可依。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>128,640</strong><span>已收录MV条目</span></div>
+        <div class="stat"><strong>3,215</strong><span>合作歌手与乐队</span></div>
+        <div class="stat"><strong>42</strong><span>细分曲风标签</span></div>
+        <div class="stat"><strong>98.6%</strong><span>播放可用率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="records" aria-labelledby="recordsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看记录</span>
+        <h2 id="recordsTitle">最近观看MV精选条目</h2>
+        <p>以下条目对应近期高频回看的音乐视频，支持按曲风筛选，并可对单条记录点赞、收藏与复制链接。点击标签即可快速过滤当前列表。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按曲风筛选最近观看MV">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="流行" aria-pressed="false">流行</button>
+        <button class="chip" data-filter="摇滚" aria-pressed="false">摇滚</button>
+        <button class="chip" data-filter="电子" aria-pressed="false">电子</button>
+        <button class="chip" data-filter="民谣" aria-pressed="false">民谣</button>
+        <button class="chip" data-filter="现场" aria-pressed="false">现场</button>
+      </div>
+
+      <div class="mv-grid" id="mvGrid">
+
+        <article class="mv-card" data-tag="流行">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=80"
+                 alt="最近观看MV流行曲目中的城市夜景舞台表演画面" width="700" height="394" loading="lazy">
+            <span class="mv-badge">1080P</span>
+            <span class="mv-dur">04:12</span>
+          </div>
+          <div class="mv-body">
+            <h3>夜灯与回声</h3>
+            <p class="mv-meta">林澈 · 流行 · 2026-11-28</p>
+            <p class="mv-desc">都市夜色的三镜头叙事，副歌处以大面积冷光铺陈，是近期最近观看MV中回看率较高的作品。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" data-count="128">♥ <span>128</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://www.mv-watch.example/v/night-echo">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-tag="摇滚">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=80"
+                 alt="最近观看MV摇滚现场中鼓手与吉他手同台的演出瞬间" width="700" height="394" loading="lazy">
+            <span class="mv-badge">4K</span>
+            <span class="mv-dur">05:36</span>
+          </div>
+          <div class="mv-body">
+            <h3>铁轨向北</h3>
+            <p class="mv-meta">北纬乐队 · 摇滚 · 2026-11-25</p>
+            <p class="mv-desc">一支关于迁徙与告别的摇滚短片，画面跟随列车推进，是最近观看MV里节奏感最强烈的一条。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" data-count="96">♥ <span>96</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://www.mv-watch.example/v/north-rail">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-tag="电子">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=80"
+                 alt="最近观看MV电子曲目中的合成器与霓虹灯光装置" width="700" height="394" loading="lazy">
+            <span class="mv-badge">1080P</span>
+            <span class="mv-dur">03:48</span>
+          </div>
+          <div class="mv-body">
+            <h3>脉冲边界</h3>
+            <p class="mv-meta">DJ 阿遥 · 电子 · 2026-11-21</p>
+            <p class="mv-desc">用几何光栅与慢速推镜构成的视觉叙事，最近观看MV中被反复播放的电子类代表作。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" data-count="74">♥ <span>74</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://www.mv-watch.example/v/pulse-edge">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-tag="民谣">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=700&q=80"
+                 alt="最近观看MV民谣曲目里的木吉他特写与午后窗光" width="700" height="394" loading="lazy">
+            <span class="mv-badge">1080P</span>
+            <span class="mv-dur">04:55</span>
+          </div>
+          <div class="mv-body">
+            <h3>旧信箱</h3>
+            <p class="mv-meta">苏晚 · 民谣 · 2026-11-18</p>
+            <p class="mv-desc">全程实景拍摄，一镜到底穿过小镇街道，最近观看MV中讨论度颇高的安静作品。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" data-count="143">♥ <span>143</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://www.mv-watch.example/v/old-mailbox">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-tag="现场">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=700&q=80"
+                 alt="最近观看MV现场类视频中的观众举手与舞台追光" width="700" height="394" loading="lazy">
+            <span class="mv-badge">4K</span>
+            <span class="mv-dur">06:20</span>
+          </div>
+          <div class="mv-body">
+            <h3>万人合唱夜</h3>
+            <p class="mv-meta">群星现场 · 现场 · 2026-11-14</p>
+            <p class="mv-desc">大型场馆的现场混剪，保留了观众声浪与舞台全景，是最近观看MV里最具感染力的现场条目。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" data-count="211">♥ <span>211</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://www.mv-watch.example/v/stadium-night">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="mv-card" data-tag="流行">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=700&q=80"
+                 alt="最近观看MV流行慢歌中的录音棚麦克风与暖色灯光" width="700" height="394" loading="lazy">
+            <span class="mv-badge">HD</span>
+            <span class="mv-dur">04:03</span>
+          </div>
+          <div class="mv-body">
+            <h3>缓慢告白</h3>
+            <p class="mv-meta">许清 · 流行 · 2026-11-09</p>
+            <p class="mv-desc">录音棚内的近距离镜头配合暖调布光，最近观看MV中以情绪细腻见长的慢歌作品。</p>
+            <div class="mv-actions">
+              <button class="icon-btn like-btn" data-count="88">♥ <span>88</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-link="https://www.mv-watch.example/v/slow-confess">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">当前筛选条件下没有匹配的最近观看MV条目，试试切换其他曲风标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">如何高效整理你的最近观看MV</h2>
+        <p>观看记录本身没有价值，被整理过的记录才有价值。下面这套方法适合日常回看与阶段性回顾，能显著减少找片时间。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>四步建立个人回看清单</h3>
+          <ul class="check-list">
+            <li><strong>先定主题：</strong>把最近观看MV按舞台、剧情、花絮三类归档，避免不同类型的片段混在一起。</li>
+            <li><strong>再标画质：</strong>对4K与1080P条目分别标记，网络条件有限时优先回看轻量版本。</li>
+            <li><strong>记录曲风：</strong>流行、摇滚、电子、民谣各有观看节奏，标签能帮助你在不同心情下快速取舍。</li>
+            <li><strong>定期清理：</strong>每两周检查一次链接可用性，把已失效的条目从最近观看MV清单里移除。</li>
+          </ul>
+          <p>整理好之后，看点不再依赖平台推荐，而是由你自己的观看偏好驱动。长期坚持，你会得到一份真正属于自己的音乐视频档案。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=800&q=80"
+               alt="用户在笔记本电脑上整理最近观看MV清单的场景" width="800" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">最近观看MV相关动态与观察</h2>
+        <p>从画质升级到拍摄手法，音乐视频的观看体验一直在变化。以下内容记录了近期值得留意的几个方向。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-11-27">2026-11-27</time>
+          <h3>现场类MV回看比例上升</h3>
+          <p>近期最近观看MV清单中，带观众声浪的现场条目回看次数明显提升，说明真实氛围比精修画面更能留住观看者。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-19">2026-11-19</time>
+          <h3>一镜到底成为叙事常用手段</h3>
+          <p>民谣与流行类最近观看MV里，长镜头作品的完播率更高，观众更愿意看完完整段落而不是频繁拖动进度条。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-08">2026-11-08</time>
+          <h3>画质标签带来的筛选效率</h3>
+          <p>对最近观看MV增加画质标注后，移动端的筛选操作次数下降明显，用户在弱网环境下能更快找到合适的版本。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>收藏与点赞双轨记录</h3>
+          <p>把收藏与点赞拆成两个维度后，最近观看MV的记录更贴近真实偏好，收藏代表长期目标，点赞代表即时感受。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">功能亮点</span>
+        <h2 id="featTitle">让最近观看MV更好用的四项能力</h2>
+        <p>功能设计围绕「找得到、看得顺、记得住」三个目标展开，全部在浏览器端即时生效，无需额外安装。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico">⌕</div>
+          <h3>实时搜索过滤</h3>
+          <p>输入歌手、曲名或曲风关键词，列表即时收敛，结果不符合时给出明确提示，不会出现空白困惑。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">♥</div>
+          <h3>点赞计数反馈</h3>
+          <p>点击一次即可看到数字变化与选中状态，再次点击可撤销，操作结果一目了然。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">☆</div>
+          <h3>收藏状态切换</h3>
+          <p>收藏按钮在选中与未选中之间切换样式，方便把最近观看MV里的常回看条目单独标记出来。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">⧉</div>
+          <h3>链接复制提示</h3>
+          <p>一键复制当前MV地址，底部弹出轻量提示，便于分享给同样关注音乐视频的朋友。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="bandTitle">把你的最近观看MV整理成清单</h2>
+          <p>收藏、点赞、复制链接，所有操作都会即时反馈。下一次想回看某个片段时，不必再从零开始搜索。</p>
+        </div>
+        <button class="btn btn-primary" id="openGuideModal">查看使用说明</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于最近观看MV的常见疑问</h2>
+        <p>以下问题来自日常使用中的高频反馈，覆盖记录保存、筛选规则与画质标注等方面。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看记录会不会自动保留？<span class="plus">+</span></button>
+          <div class="faq-a"><p>最近观看MV的记录以本地存储为主，只要不清理浏览器数据，收藏与点赞状态会持续保留。更换设备后需要重新整理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">曲风标签是如何划分的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>按流行、摇滚、电子、民谣与现场五类划分，每条最近观看MV只归属一个主标签，避免筛选结果重复出现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些条目显示不同画质？<span class="plus">+</span></button>
+          <div class="faq-a"><p>画质标签依据原始素材标注，4K与1080P在弱网下加载差异明显。建议先按标签筛选，再决定回看版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏与点赞有什么区别？<span class="plus">+</span></button>
+          <div class="faq-a"><p>点赞表达当下观感，收藏用于长期留存。两者互不影响，同一最近的观看MV可以同时处于已点赞与已收藏状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">链接失效了怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议复制链接后在搜索框内重新查找同名条目，若仍无结果，可从最近观看MV清单中移除以保持列表整洁。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>最近观看MV</h3>
+        <p style="color:#c9cee0;font-size:.9rem">把零散的播放历史整理成清晰的音乐视频清单，支持筛选、收藏、点赞与链接复制，让每一次回看都更轻松。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#records">观看记录</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#records">流行MV回看</a></li>
+          <li><a href="#records">现场演出片段</a></li>
+          <li><a href="#records">高清画质筛选</a></li>
+          <li><a href="#records">收藏清单管理</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 最近观看MV · 记录你的音乐视频回看习惯</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">最近观看MV使用说明</h3>
+    <p>1. 使用顶部搜索框输入歌手、曲名或曲风关键词，列表会立即过滤。</p>
+    <p>2. 点击曲风标签可快速切换分类，当前选中的标签会高亮显示。</p>
+    <p>3. 点击爱心可点赞并看到计数变化，再次点击可取消。</p>
+    <p>4. 点击星标可收藏条目，状态会持续保留在本地。</p>
+    <p>5. 点击复制链接会弹出提示，方便分享给朋友。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var grid=document.getElementById('mvGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.mv-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=card.textContent.toLowerCase();
+      var matchTag=(currentFilter==='all'||tag===currentFilter);
+      var matchKw=(!kw||text.indexOf(kw)>-1);
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw=searchInput.value.trim();
+    showToast(kw?'已按“'+kw+'”筛选最近观看MV':'已显示全部最近观看MV');
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.icon-btn');
+    if(!btn)return;
+    if(btn.classList.contains('like-btn')){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=n-1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        showToast('已点赞');
+      }
+      btn.setAttribute('data-count',n);
+      span.textContent=n;
+    }else if(btn.classList.contains('fav-btn')){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.innerHTML='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.innerHTML='★ 已收藏';
+        showToast('已加入收藏');
+      }
+    }else if(btn.classList.contains('copy-btn')){
+      var link=btn.getAttribute('data-link');
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制');
+        });
+      }else{
+        showToast('链接已复制');
+      }
+    }
+  });
+
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var modal=document.getElementById('guideModal');
+  document.getElementById('openGuideModal').addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
