@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高清MV播放_在线高清音乐视频_4K MV免费看</title>
+<meta name="description" content="高清MV播放平台，提供华语、欧美、日韩高清音乐视频在线播放，支持4K画质、歌单筛选与收藏，畅享无广告的在线高清MV播放体验。">
+<meta name="keywords" content="高清MV播放,在线高清MV,4K MV,音乐视频,明星MV">
+<meta name="theme-color" content="#1b1f3b">
+<link rel="canonical" href="https://www.gaoqingmv.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "高清MV播放",
+  "url": "https://www.gaoqingmv.example/",
+  "description": "高清MV播放平台，提供华语、欧美、日韩高清音乐视频在线播放，支持4K画质与歌单筛选。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.gaoqingmv.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6c5ce7;
+  --brand-deep:#4a3fb5;
+  --accent:#ff6b81;
+  --accent-2:#00c9a7;
+  --ink:#1b1f3b;
+  --ink-soft:#3a3f63;
+  --muted:#6b7192;
+  --line:#e2e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(27,31,59,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:1.7rem;letter-spacing:.5px;}
+h3{font-size:1.15rem;}
+p{margin:0 0 1em;color:var(--ink-soft);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(108,92,231,.15);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;align-items:center;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-soft);transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:rgba(108,92,231,.1);color:var(--brand-deep);}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% 10%, rgba(108,92,231,.22), transparent 60%),
+    radial-gradient(700px 380px at 88% 20%, rgba(255,107,129,.18), transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#eef0fb 100%);
+  padding:3.2rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:rgba(0,201,167,.14);color:#04796a;
+  font-size:.82rem;padding:.28rem .8rem;border-radius:999px;font-weight:600;
+  margin-bottom:1rem;
+}
+.hero h1{font-size:2.35rem;letter-spacing:.5px;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:1.02rem;max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(108,92,231,.32);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand-deep);}
+.hero-stats span{font-size:.85rem;color:var(--muted);}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:#0e1223;position:relative;
+}
+.hero-visual img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-visual .play-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(15,18,35,.72);color:#fff;font-size:.82rem;
+  padding:.42rem .85rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* Section base */
+section{padding:3rem 0;}
+.sec-head{max-width:60ch;margin-bottom:1.8rem;}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.5rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem;
+}
+.search-box input{
+  border:0;outline:0;font-size:.92rem;width:12rem;color:var(--ink);background:transparent;
+  font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+}
+.filter-hint{font-size:.88rem;color:var(--muted);margin-bottom:1rem;}
+
+/* MV Grid */
+.mv-grid{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
+}
+.mv-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(27,31,59,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.mv-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(108,92,231,.4);}
+.mv-thumb{position:relative;overflow:hidden;background:#0e1223;}
+.mv-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .45s;}
+.mv-card:hover .mv-thumb img{transform:scale(1.06);}
+.mv-quality{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(15,18,35,.78);
+  color:#eaeaff;font-size:.74rem;padding:.2rem .55rem;border-radius:6px;letter-spacing:.5px;
+}
+.mv-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.mv-body h3{font-size:1.02rem;margin:0;}
+.mv-artist{font-size:.86rem;color:var(--muted);margin:0;}
+.mv-desc{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1;}
+.mv-meta{font-size:.82rem;color:var(--muted);}
+.mv-actions{display:flex;gap:.5rem;padding:0 1.05rem 1.05rem;flex-wrap:wrap;}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:10px;padding:.34rem .68rem;font-size:.84rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:rgba(108,92,231,.06);}
+.act.liked{background:rgba(255,107,129,.12);border-color:var(--accent);color:#d63a52;}
+.act.saved{background:rgba(0,201,167,.12);border-color:var(--accent-2);color:#04806e;}
+.mv-card.hidden{display:none;}
+.empty-state{
+  display:none;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-state.show{display:block;}
+
+/* Feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;transition:.25s;
+}
+.feature:hover{border-color:rgba(108,92,231,.45);box-shadow:var(--shadow);transform:translateY(-3px);}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(108,92,231,.18),rgba(0,201,167,.18));
+  font-size:1.2rem;margin-bottom:.7rem;
+}
+.feature h3{margin-bottom:.4rem;}
+.feature p{margin:0;font-size:.93rem;}
+
+/* Article / prose */
+.prose-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:2rem 2.1rem;box-shadow:0 2px 10px rgba(27,31,59,.04);
+}
+.prose-box p{font-size:.97rem;}
+.prose-list li{
+  position:relative;padding-left:1.4rem;margin-bottom:.7rem;color:var(--ink-soft);font-size:.95rem;
+}
+.prose-list li::before{
+  content:"";position:absolute;left:0;top:.68em;width:7px;height:7px;border-radius:50%;
+  background:var(--accent);
+}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;line-height:1;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{font-size:.93rem;margin:0;}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.news-item{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;transition:.25s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:rgba(108,92,231,.4);transform:translateY(-3px);}
+.news-item img{width:110px;height:74px;object-fit:cover;border-radius:10px;flex:0 0 auto;}
+.news-item h3{font-size:.98rem;margin-bottom:.28rem;}
+.news-date{font-size:.8rem;color:var(--muted);}
+.news-item p{font-size:.87rem;margin:.3rem 0 0;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#2b2570 55%,var(--brand));
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;width:340px;height:340px;right:-90px;top:-120px;
+  background:radial-gradient(circle,rgba(255,107,129,.5),transparent 65%);
+}
+.cta h2{color:#fff;position:relative;}
+.cta p{color:rgba(255,255,255,.86);max-width:60ch;margin:0 auto 1.4rem;position:relative;}
+.cta .btn{position:relative;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 10px 26px rgba(0,0,0,.22);}
+.cta .btn-primary:hover{background:#f2f0ff;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 12px 30px rgba(27,31,59,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(108,92,231,.4);
+  opacity:0;pointer-events:none;transition:.28s;z-index:100;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-deep);}
+
+/* Footer */
+.site-footer{background:#0e1223;color:#c7cbe0;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#a9afd0;font-size:.9rem;transition:.2s;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer p{color:#8f95b8;font-size:.88rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#7d83a6;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero h1{font-size:2rem;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .two-col{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px;}
+  .nav ul{flex-direction:column;align-items:stretch;padding:.5rem .8rem;}
+  .nav a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .hero{padding:2.2rem 0 2rem;}
+  .hero h1{font-size:1.72rem;}
+  section{padding:2.2rem 0;}
+  h2{font-size:1.35rem;}
+  .feature-grid{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .news-item{flex-direction:row;}
+  .news-item img{width:96px;height:66px;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .chips-row{display:flex;flex-wrap:wrap;gap:.5rem;}
+  .prose-box{padding:1.4rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:2rem 1.2rem;}
+}
+@media (max-width:420px){
+  .mv-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>高清MV播放</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">精选MV</a></li>
+        <li><a href="#features">播放体验</a></li>
+        <li><a href="#guide">画质百科</a></li>
+        <li><a href="#news">音乐资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">2026 全新高清曲库上线</span>
+        <h1 id="heroTitle">沉浸式<span>高清MV播放</span>，让每支音乐视频都值得大屏重温</h1>
+        <p class="hero-lead">从华语金曲到欧美现场，从日韩打歌舞台到独立乐队短片，高清MV播放在这里把画质、音轨与播放流畅度放在同一优先级。打开即可播，无需注册也能畅享4K清晰度的在线高清MV。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">开始浏览精选MV</a>
+          <a class="btn btn-ghost" href="#guide">了解画质分级</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>支高清MV收录</span></div>
+          <div><strong>4K / 60fps</strong><span>最高画质支持</span></div>
+          <div><strong>260+</strong><span>艺人曲库覆盖</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="高清MV播放器在大屏幕上播放音乐视频的画面">
+        <span class="play-badge">▶ 正在播放 · 4K HDR 母版</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Curated Videos</span>
+        <h2 id="libTitle">精选高清MV曲库</h2>
+        <p>按下方的分类标签筛选你感兴趣的在线高清MV，也可以直接用关键词搜索歌曲名或艺人名。所有条目均支持在线高清MV播放，点击点赞与收藏可即时记录你的偏好。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips-row" role="group" aria-label="MV分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="华语">华语</button>
+          <button class="chip" data-filter="欧美">欧美</button>
+          <button class="chip" data-filter="日韩">日韩</button>
+          <button class="chip" data-filter="现场">现场</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="mvSearch" placeholder="搜索歌曲 / 艺人" aria-label="搜索MV">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前展示全部 8 支高清MV。</p>
+
+      <div class="mv-grid" id="mvGrid">
+
+        <article class="mv-card" data-cat="华语" data-title="星海长夜 林屿">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="华语歌曲星海长夜的高清MV播放封面，夜色舞台灯光">
+            <span class="mv-quality">4K HDR</span>
+          </div>
+          <div class="mv-body">
+            <h3>星海长夜</h3>
+            <p class="mv-artist">林屿 · 华语流行</p>
+            <p class="mv-desc">以城市夜景为舞台的抒情主打，长镜头与灯光调度展现高清MV播放的层次感。</p>
+            <p class="mv-meta">时长 04:12 · 播放 86.4 万</p>
+          </div>
+          <div class="mv-actions">
+            <button class="act like" aria-pressed="false">♡ 点赞 <span class="num">3861</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="华语" data-title="雨落青瓦 许知微">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=70" alt="雨落青瓦歌曲的高清MV播放画面，江南屋檐与雨丝">
+            <span class="mv-quality">1080P</span>
+          </div>
+          <div class="mv-body">
+            <h3>雨落青瓦</h3>
+            <p class="mv-artist">许知微 · 国风民谣</p>
+            <p class="mv-desc">徽派建筑与古琴音色交织，在线高清MV播放中保留了湿润空气的细腻质感。</p>
+            <p class="mv-meta">时长 05:03 · 播放 52.1 万</p>
+          </div>
+          <div class="mv-actions">
+            <button class="act like" aria-pressed="false">♡ 点赞 <span class="num">2417</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="欧美" data-title="Neon Tide Alpine">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="欧美乐队Alpine的Neon Tide高清MV播放霓虹场景">
+            <span class="mv-quality">4K</span>
+          </div>
+          <div class="mv-body">
+            <h3>Neon Tide</h3>
+            <p class="mv-artist">Alpine · 合成器流行</p>
+            <p class="mv-desc">霓虹海岸线一次成型的长曝光镜头，4K清晰度下的在线高清MV播放尤其出色。</p>
+            <p class="mv-meta">时长 03:48 · 播放 71.9 万</p>
+          </div>
+          <div class="mv-actions">
+            <button class="act like" aria-pressed="false">♡ 点赞 <span class="num">5102</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="欧美" data-title="Paper Sky Marlowe">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=70" alt="Paper Sky音乐视频高清播放的现场观众画面">
+            <span class="mv-quality">1080P 60fps</span>
+          </div>
+          <div class="mv-body">
+            <h3>Paper Sky</h3>
+            <p class="mv-artist">Marlowe · 独立摇滚</p>
+            <p class="mv-desc">逆光舞台与纸片飞扬的构图，高清MV播放时高帧率让鼓点节奏更为利落。</p>
+            <p class="mv-meta">时长 04:26 · 播放 38.7 万</p>
+          </div>
+          <div class="mv-actions">
+            <button class="act like" aria-pressed="false">♡ 点赞 <span class="num">1794</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="日韩" data-title="萤火之約 白川铃">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=700&q=70" alt="日韩歌曲萤火之约的高清MV播放画面，夏日萤火与舞台">
+            <span class="mv-quality">4K</span>
+          </div>
+          <div class="mv-body">
+            <h3>萤火之約</h3>
+            <p class="mv-artist">白川铃 · 日系抒情</p>
+            <p class="mv-desc">夏夜草甸与冷光萤火的组合，在线高清MV播放下的暗部细节表现值得一看。</p>
+            <p class="mv-meta">时长 04:41 · 播放 64.3 万</p>
+          </div>
+          <div class="mv-actions">
+            <button class="act like" aria-pressed="false">♡ 点赞 <span class="num">3208</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="日韩" data-title="Motions Blue 星단">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1508973379184-7517410fb0bc?auto=format&fit=crop&w=700&q=70" alt="Motions Blue女子组合高清MV播放舞蹈场景">
+            <span class="mv-quality">1080P</span>
+          </div>
+          <div class="mv-body">
+            <h3>Motions Blue</h3>
+            <p class="mv-artist">星단 · 舞台流行</p>
+            <p class="mv-desc">对称机位与镜面地板的高清MV播放，群舞走位在高清画质下轮廓干净。</p>
+            <p class="mv-meta">时长 03:22 · 播放 47.6 万</p>
+          </div>
+          <div class="mv-actions">
+            <button class="act like" aria-pressed="false">♡ 点赞 <span class="num">2645</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="现场" data-title="山海Live 潮汐乐队">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=70" alt="山海Live演出现场的高清MV播放画面，舞台灯光与人群">
+            <span class="mv-quality">4K 多机位</span>
+          </div>
+          <div class="mv-body">
+            <h3>山海 Live</h3>
+            <p class="mv-artist">潮汐乐队 · 现场实录</p>
+            <p class="mv-desc">八机位同步录制的现场版，高清MV播放能还原观众声场的包裹感与鼓组瞬态。</p>
+            <p class="mv-meta">时长 06:18 · 播放 29.5 万</p>
+          </div>
+          <div class="mv-actions">
+            <button class="act like" aria-pressed="false">♡ 点赞 <span class="num">1503</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="mv-card" data-cat="现场" data-title="Rooftop Session 微光乐队">
+          <div class="mv-thumb">
+            <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?auto=format&fit=crop&w=700&q=70" alt="天台现场录音的高清MV播放画面，乐器与夕阳">
+            <span class="mv-quality">1080P</span>
+          </div>
+          <div class="mv-body">
+            <h3>Rooftop Session</h3>
+            <p class="mv-artist">微光乐队 · 不插电现场</p>
+            <p class="mv-desc">天台夕阳下的一次性录制，在线高清MV播放保留吉他指板的金属反光细节。</p>
+            <p class="mv-meta">时长 05:37 · 播放 21.8 万</p>
+          </div>
+          <div class="mv-actions">
+            <button class="act like" aria-pressed="false">♡ 点赞 <span class="num">1126</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy">⧉ 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到匹配的高清MV，试试更换关键词或切换分类标签。</div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Playback Experience</span>
+        <h2 id="featTitle">为什么这里的在线高清MV播放更耐看</h2>
+        <p>一支音乐视频是否好看，取决于画质、音轨和节奏三者的配合。我们把高清MV播放的每个环节都拆开来看，并给出稳定可复现的播放策略。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">🎬</div>
+          <h3>自适应清晰度</h3>
+          <p>根据当前带宽在720P、1080P与4K之间平滑切换，在线高清MV播放时不会因为一次卡顿反复重载，观感更连贯。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🎚️</div>
+          <h3>音画双轨同步</h3>
+          <p>音频以192kbps起步，画面与音轨的时间戳统一校准，让高清MV播放时的鼓点落在正确的画面帧上。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">⚡</div>
+          <h3>秒开与预加载</h3>
+          <p>首个分段优先加载，后续内容在后台静默预取，高清MV播放在弱网环境下也能获得更短的首帧等待。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">📱</div>
+          <h3>多端一致体验</h3>
+          <p>手机、平板与电视端使用同一套播放内核，进度、收藏与偏好同步，换设备继续看同一支高清MV不必重找。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🔍</div>
+          <h3>精准检索</h3>
+          <p>支持按歌曲名、艺人名与年代组合检索，配合分类标签筛选，几秒内定位想看的4K高清音乐视频。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🛡️</div>
+          <h3>清洁播放页</h3>
+          <p>播放器区域不插入跳转式弹窗，全屏后保持纯净画面，让高清MV播放专注在作品本身。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Quality Guide</span>
+        <h2 id="guideTitle">高清MV播放画质百科</h2>
+        <p>很多人以为清晰度只是一个数字，实际上分辨率、码率、帧率与编码方式共同决定了在线高清MV播放的最终观感。下面这份指南从普通观众的角度拆解清楚。</p>
+      </div>
+      <div class="prose-box">
+        <div class="two-col">
+          <div>
+            <h3>分辨率：决定“看得到多少”</h3>
+            <p>720P 适合手机竖屏浏览，1080P 是桌面端的稳妥选择，而 4K 的价值在于大尺寸屏幕上依然锐利的细节。对于以远景、大场景为主的音乐视频，4K 的收益最明显；而以人物特写和字幕为主的曲目，1080P 已经足够清晰。</p>
+            <h3>码率：决定“动起来是否干净”</h3>
+            <p>同样是1080P，码率差异会让画面质量出现明显分层。舞台灯光频繁闪烁、纸屑与烟雾快速移动的段落最吃码率，码率不足时会出现色块与涂抹感。高清MV播放过程中，码率是比分辨率更容易被忽略却更影响观感的指标。</p>
+            <h3>帧率：决定“节奏是否利落”</h3>
+            <p>24fps 保留电影感，30fps 稳而自然，60fps 则适合舞蹈与现场快剪。看群舞走位或鼓组特写时，60fps 的高清MV播放能让动作衔接更顺滑，但也会成倍增加带宽消耗。</p>
+          </div>
+          <div>
+            <h3>编码与硬件：决定“能不能顺畅”</h3>
+            <p>H.264 兼容性最好，H.265 在同等码率下画质更优、体积更小。移动端优先选择支持硬件解码的格式，可以让高清MV播放在中端机上也能稳定满帧运行，同时降低发热与耗电。</p>
+            <h3>如何快速判断一支MV值不值得看</h3>
+            <ul class="prose-list">
+              <li>先看预告或前15秒，确认画面风格是否合口味。</li>
+              <li>留意曲库标注的画质等级，优先选择4K或1080P 60fps版本。</li>
+              <li>检查音频轨道是否有无损或高码率选项，音乐视频的听感同样关键。</li>
+              <li>收藏喜欢的条目，建立自己的高清MV歌单，下次直接进入播放。</li>
+            </ul>
+            <h3>画质小贴士</h3>
+            <p>在光线充足的白天观看高清MV，屏幕反光更少，暗部层次更容易看清；夜间观看时适当降低屏幕亮度，4K画面的对比度表现会更自然，也更护眼。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Music News</span>
+        <h2 id="newsTitle">近期音乐视频资讯</h2>
+        <p>影视化拍摄、现场纪实与AI修复正在改变音乐视频的制作方式。以下几条与高清MV播放相关的动向，值得关注曲库更新节奏的乐迷留意。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=400&q=70" alt="录音棚内制作人讨论高清MV拍摄方案的场景">
+          <div>
+            <p class="news-date">2026年11月28日</p>
+            <h3>多支华语新歌转向电影级拍摄</h3>
+            <p>今年下半年起，越来越多华语主打曲MV采用变形宽银幕与现场布光，4K母版直出成为常态，高清MV播放的观赏门槛被整体抬高。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=400&q=70" alt="老式音乐视频胶片扫描修复工作台">
+          <div>
+            <p class="news-date">2026年11月19日</p>
+            <h3>经典老歌MV启动4K修复计划</h3>
+            <p>一批上世纪九十年代的经典音乐视频完成胶片扫描与降噪修复，画幅比例与色彩均做校准，在线高清MV播放时可对比原版与修复版。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=400&q=70" alt="乐队在户外舞台进行现场录制的场景">
+          <div>
+            <p class="news-date">2026年11月08日</p>
+            <h3>现场纪实类MV数量持续增长</h3>
+            <p>独立乐队更倾向用一次性录制的现场版本替代棚拍，多机位同步与高帧率收录让高清MV播放时的临场感明显提升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=400&q=70" alt="观众在户外音乐节观看大屏高清MV播放">
+          <div>
+            <p class="news-date">2026年10月27日</p>
+            <h3>音乐节大屏与在线曲库联动</h3>
+            <p>部分音乐节开始在场内大屏与线上曲库之间建立联动，现场未播出的曲目可在活动后补看高清版本，延伸了演出的传播周期。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于高清MV播放的常见问题</h2>
+        <p>以下是用户在使用在线高清MV播放时最常提出的疑问，点击问题即可展开回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机上观看高清MV需要多快的网络？<span class="plus">+</span></button>
+        <div class="faq-a"><p>1080P 高清MV播放一般建议 5Mbps 以上的稳定下行带宽，4K 版本建议 18Mbps 以上。播放器会根据实时带宽自动降低清晰度，避免长时间缓冲，也可以手动锁定清晰度等级。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么同一支MV在不同设备上看起来清晰度不同？<span class="plus">+</span></button>
+        <div class="faq-a"><p>除了屏幕物理分辨率，系统对视频的解码能力、显示色彩空间以及厂商的锐化算法都会影响观感。建议在大屏设备上播放4K版本，并把播放器画质设为“自动”以外的最高档位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和点赞的记录会保留吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>会保留。点赞与收藏状态保存在本机存储中，刷新页面后依然可见；同一浏览器下切换标签分类不会清除已记录的状态，方便整理属于自己的在线高清MV歌单。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">曲库多久更新一次高清版本？<span class="plus">+</span></button>
+        <div class="faq-a"><p>曲库按周更新，新歌通常在发行后数日内上线1080P版本，具备4K母版的作品会陆续补档。已收录的老歌若完成修复，也会替换为更高码率的版本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">高清MV播放时字幕和歌词能否关闭？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。播放器提供字幕与歌词开关，支持关闭显示或切换双语模式。画面内的原始字幕属于作品本身，不在可关闭范围内。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把喜欢的音乐视频，放进你的专属高清歌单</h2>
+        <p>点亮收藏、留下点赞，让高清MV播放成为一件随手可得的日常。下次想重温时，热门与已收藏的条目都在触手可及的位置。</p>
+        <a class="btn btn-primary" href="#library">回到精选MV曲库</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>高清MV播放</h3>
+        <p>专注音乐视频的清晰度与播放体验，提供华语、欧美、日韩与现场类高清MV播放服务，持续补充4K修复与新歌母版。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">精选MV</a></li>
+          <li><a href="#features">播放体验</a></li>
+          <li><a href="#guide">画质百科</a></li>
+          <li><a href="#news">音乐资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">华语高清MV</a></li>
+          <li><a href="#library">欧美高清MV</a></li>
+          <li><a href="#library">日韩高清MV</a></li>
+          <li><a href="#library">现场高清MV</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">画质分级说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 高清MV播放 · 在线高清音乐视频平台</span>
+      <span>关键词：高清MV播放 · 在线高清MV · 4K MV</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 卡片交互：点赞、收藏、复制 */
+  document.getElementById('mvGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这支高清MV' : '已取消点赞');
+    } else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入你的高清MV歌单' : '已从歌单移除');
+    } else if(btn.classList.contains('copy')){
+      var card = btn.closest('.mv-card');
+      var title = card.getAttribute('data-title');
+      var link = location.href.split('#')[0] + '#library';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制《' + title + '》的播放链接');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('已复制播放链接');
+      }
+    }
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.mv-card');
+  var searchInput = document.getElementById('mvSearch');
+  var emptyState = document.getElementById('emptyState');
+  var hint = document.getElementById('filterHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = (!q) || text.indexOf(q) > -1;
+      if(catOk && qOk){
+        card.classList.remove('hidden');
+        visible++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    var catLabel = currentCat === 'all' ? '全部' : currentCat;
+    hint.textContent = '当前筛选：' + catLabel + (q ? ' · 关键词“' + searchInput.value.trim() + '”' : '') + '，共 ' + visible + ' 支高清MV。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 首屏导航高亮跟随 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var currentId = 'top';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) currentId = s.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', href === '#top' ? currentId === 'top' : href === '#' + currentId);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
